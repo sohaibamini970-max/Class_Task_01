@@ -1,0 +1,62 @@
+#container {
+    margin-top: 100px;
+    width: 1300px;
+    height: 400px;
+
+}
+
+#heading {
+    margin-left: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#icons {
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#classheading {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#classpara {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#button1 {
+    width: 150px;
+    margin-left: 70px;
+    margin-top: 10px;
+    height: 30px;
+    background-color: black;
+    color: white;
+    border-radius: 50px;
+}
+
+#classes {
+    margin-left: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#class1 {
+    margin-left: 20px;
+    padding: 20px;
+    width: 280px;
+    height: 200px;
+    border: 2px solid black;
+}
